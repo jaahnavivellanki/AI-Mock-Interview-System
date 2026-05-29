@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Interview Simulator
 
 A full-stack AI-powered text interview simulator built with FastAPI, React, Redis, and OpenAI.
@@ -355,3 +356,7 @@ For issues or questions, check:
 1. Browser console for client-side errors
 2. Docker logs: `docker-compose logs backend`
 3. Backend terminal for application errors
+=======
+# AI-Mock-Interview-System
+Scalable AI-driven interview simulation platform with FastAPI backend, React TypeScript frontend, Redis session storage, OpenAI-powered summarization, Docker containerization, and REST API architecture.
+>>>>>>> 2e6ea6f2953e46b8929b8212a88afed16b84c46e
