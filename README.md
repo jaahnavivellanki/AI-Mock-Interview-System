@@ -64,7 +64,7 @@ Redis     OpenAI API
 ### Clone Repository
 
 ```bash
-git clone https://github.com/your-username/AI-Mock-Interview-System.git
+git clone https://github.com/jaahnavivellanki/AI-Mock-Interview-System.git
 cd AI-Mock-Interview-System
 ```
 
